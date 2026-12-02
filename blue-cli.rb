@@ -5,21 +5,21 @@
 class BlueCli < Formula
   desc "CLI for Blue workspace management"
   homepage "https://blue.app"
-  version "0.14.0"
+  version "0.14.1"
   license "Proprietary"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/heyblueteam/cli/releases/download/v0.14.0/blue_darwin_amd64.tar.gz"
-      sha256 "f9b45534b11746ff972956d8e145da393752433479b31eaf453e525d81760a47"
+      url "https://github.com/heyblueteam/cli/releases/download/v0.14.1/blue_darwin_amd64.tar.gz"
+      sha256 "1eadd490ad511d819ff2446bad5288db44ae0f4dc313fb16920c3f703e2e9c56"
 
       define_method(:install) do
         bin.install "blue"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/heyblueteam/cli/releases/download/v0.14.0/blue_darwin_arm64.tar.gz"
-      sha256 "d8abf2b8673fc4ff722ea4ba251280d353c327d412f429744eb32658324ba6aa"
+      url "https://github.com/heyblueteam/cli/releases/download/v0.14.1/blue_darwin_arm64.tar.gz"
+      sha256 "1d8892b3bdf357a3192ef32db55ed6ab74dbc5ee1706edf636c727d525057258"
 
       define_method(:install) do
         bin.install "blue"
@@ -29,15 +29,15 @@ class BlueCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/heyblueteam/cli/releases/download/v0.14.0/blue_linux_amd64.tar.gz"
-      sha256 "12ede000a5ffb0f02043b18b29a79a59072fdc6db47c9c6b55ceceee55b4d595"
+      url "https://github.com/heyblueteam/cli/releases/download/v0.14.1/blue_linux_amd64.tar.gz"
+      sha256 "8d9db8a679bb356f943662ab68f2625211f38133d9e7df944a3afc4930d64686"
       define_method(:install) do
         bin.install "blue"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/heyblueteam/cli/releases/download/v0.14.0/blue_linux_arm64.tar.gz"
-      sha256 "86e2705ed7fbd3421b8cc374f76fa1871abea2d1383a912bf3e1f9839cd97685"
+      url "https://github.com/heyblueteam/cli/releases/download/v0.14.1/blue_linux_arm64.tar.gz"
+      sha256 "17597bc34d6ea62218125c5354c01702f76770d02b437cc2bd8020b1bd0bbaf6"
       define_method(:install) do
         bin.install "blue"
       end
